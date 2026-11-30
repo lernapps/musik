@@ -20,7 +20,7 @@ permissions:
 
 jobs:
   cleanup:
-    uses: lernapps/tooling/.github/workflows/preview-cleanup.yml@v0.20.8 # v0.20.7
+    uses: lernapps/tooling/.github/workflows/preview-cleanup.yml@7df48c6c84c882822222c229407e813caa359dc3 # v0.20.8
     with:
       tooling-ref: "v0.20.8" # the script of the same version
       dry-run: ${{ inputs.dry-run == true }}
