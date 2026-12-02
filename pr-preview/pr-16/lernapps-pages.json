@@ -1,6 +1,7 @@
 {
   "format": 1,
   "strand": "none",
+  "recapSkip": true,
   "pages": [
     {
       "path": "hoeren/laut-leise/",
