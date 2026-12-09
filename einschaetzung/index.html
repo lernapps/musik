@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script type="module" crossorigin src="../assets/index-ChTwKSgm.js"></script>
+    <script type="module" crossorigin src="../assets/index-JVy8sf1F.js"></script>
     <link rel="modulepreload" crossorigin href="../assets/tasks-CBGadfPz-g2Z2Af0S.js">
-    <link rel="stylesheet" crossorigin href="../assets/index-CON3NMYN.css">
+    <link rel="stylesheet" crossorigin href="../assets/index-CJiCCQOO.css">
     <title>Selbsteinschätzung – Musik erleben</title>
     <meta name="description" content="Hör zu, klatsche, singe und probiere aus! In diesen Kapiteln erlebst du Töne, Rhythmen und Noten selbst. Du lernst, wie Musik aufgebaut ist, und baust zum Schluss eigene kleine Stücke. Die Klänge entstehen in deinem Browser. Das Mikrofon ist freiwillig: Jede Übung geht auch ohne. Nichts wird aufgenommen oder gespeichert. Für die Klassen 5 bis 7." />
     <meta name="lernapps-archetype" content="explainer" />
@@ -40,14 +40,15 @@
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Bringe die Lautstärken in die Reihenfolge von leise nach laut. Das leiseste zuerst.</legend>
-<p class="question-hint">Gib jedem Eintrag seinen Platz: 1 für den ersten.</p>
-<ul class="question-pairs">
-<li><label><span>piano</span> <select name="frage-a1-1" data-item="1"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-<li><label><span>pianissimo</span> <select name="frage-a1-0" data-item="0"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-<li><label><span>mezzo forte</span> <select name="frage-a1-2" data-item="2"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-<li><label><span>forte</span> <select name="frage-a1-3" data-item="3"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-<li><label><span>fortissimo</span> <select name="frage-a1-4" data-item="4"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-</ul>
+<p class="question-hint">Bringe die Einträge in die richtige Reihenfolge. <span class="question-order-how" hidden>Ziehe am Griff ⠿ oder nutze die Pfeile.</span></p>
+<ol class="question-order">
+<li data-item="1"><button type="button" class="question-handle" aria-label="piano verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">piano</span><button type="button" class="question-move" data-move="-1" aria-label="piano nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="piano nach unten" hidden>▼</button></li>
+<li data-item="0"><button type="button" class="question-handle" aria-label="pianissimo verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">pianissimo</span><button type="button" class="question-move" data-move="-1" aria-label="pianissimo nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="pianissimo nach unten" hidden>▼</button></li>
+<li data-item="2"><button type="button" class="question-handle" aria-label="mezzo forte verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">mezzo forte</span><button type="button" class="question-move" data-move="-1" aria-label="mezzo forte nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="mezzo forte nach unten" hidden>▼</button></li>
+<li data-item="3"><button type="button" class="question-handle" aria-label="forte verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">forte</span><button type="button" class="question-move" data-move="-1" aria-label="forte nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="forte nach unten" hidden>▼</button></li>
+<li data-item="4"><button type="button" class="question-handle" aria-label="fortissimo verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">fortissimo</span><button type="button" class="question-move" data-move="-1" aria-label="fortissimo nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="fortissimo nach unten" hidden>▼</button></li>
+</ol>
+<p class="question-order-status question-sr" role="status"></p>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
@@ -83,14 +84,15 @@
 <form class="question-form" novalidate>
 <fieldset>
 <legend class="question-text">Bringe die Tempowörter in die Reihenfolge von langsam nach schnell. Das langsamste zuerst.</legend>
-<p class="question-hint">Gib jedem Eintrag seinen Platz: 1 für den ersten.</p>
-<ul class="question-pairs">
-<li><label><span>Moderato</span> <select name="frage-a3-2" data-item="2"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-<li><label><span>Presto</span> <select name="frage-a3-4" data-item="4"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-<li><label><span>Largo</span> <select name="frage-a3-0" data-item="0"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-<li><label><span>Allegro</span> <select name="frage-a3-3" data-item="3"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-<li><label><span>Andante</span> <select name="frage-a3-1" data-item="1"><option value="">bitte wählen</option><option value="0">Platz 1</option><option value="1">Platz 2</option><option value="2">Platz 3</option><option value="3">Platz 4</option><option value="4">Platz 5</option></select></label></li>
-</ul>
+<p class="question-hint">Bringe die Einträge in die richtige Reihenfolge. <span class="question-order-how" hidden>Ziehe am Griff ⠿ oder nutze die Pfeile.</span></p>
+<ol class="question-order">
+<li data-item="2"><button type="button" class="question-handle" aria-label="Moderato verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">Moderato</span><button type="button" class="question-move" data-move="-1" aria-label="Moderato nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Moderato nach unten" hidden>▼</button></li>
+<li data-item="4"><button type="button" class="question-handle" aria-label="Presto verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">Presto</span><button type="button" class="question-move" data-move="-1" aria-label="Presto nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Presto nach unten" hidden>▼</button></li>
+<li data-item="0"><button type="button" class="question-handle" aria-label="Largo verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">Largo</span><button type="button" class="question-move" data-move="-1" aria-label="Largo nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Largo nach unten" hidden>▼</button></li>
+<li data-item="3"><button type="button" class="question-handle" aria-label="Allegro verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">Allegro</span><button type="button" class="question-move" data-move="-1" aria-label="Allegro nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Allegro nach unten" hidden>▼</button></li>
+<li data-item="1"><button type="button" class="question-handle" aria-label="Andante verschieben: mit den Pfeiltasten hoch und runter" hidden>⠿</button><span class="question-order-text">Andante</span><button type="button" class="question-move" data-move="-1" aria-label="Andante nach oben" hidden>▲</button><button type="button" class="question-move" data-move="1" aria-label="Andante nach unten" hidden>▼</button></li>
+</ol>
+<p class="question-order-status question-sr" role="status"></p>
 </fieldset>
 <div class="question-feedback-row"><div class="question-feedback" role="status"></div></div>
 <div class="question-reveal" hidden>
@@ -354,7 +356,7 @@
 <span class="explainer-feedback-local">Nur in diesem Browser gespeichert</span>
 <button type="button" class="explainer-feedback-off">Beenden</button>
 </div>
-<script type="application/json" class="explainer-feedback-data">{"storage":"musik","app":"Musik erleben","root":"../","repository":"lernapps/musik","revision":"a6a4bc6"}</script>
+<script type="application/json" class="explainer-feedback-data">{"storage":"musik","app":"Musik erleben","root":"../","repository":"lernapps/musik","revision":"2c63b18"}</script>
 </aside>
 </template>
 <footer class="page-footer"><p>Eine Erklär-App auf lernapps.net · <a href="https://lernapps.net/imprint/">Impressum</a> · <a href="https://lernapps.net/privacy/">Datenschutz</a></p></footer>
