@@ -35,7 +35,7 @@ jobs:
     if: github.event.action != 'closed'
     runs-on: ubuntu-latest
     steps:
-      - uses: lernapps/tooling/actions/app-check@v0.24.0 # v0.23.4 # main
+      - uses: lernapps/tooling/actions/app-check@555dc8e25a59b0ea42741a67952cc6f10bb3f3c1 # v0.24.1 # main
   deploy:
     if: github.ref == 'refs/heads/main'
     needs: app
@@ -44,7 +44,7 @@ jobs:
       contents: write
       pages: write
     steps:
-      - uses: lernapps/tooling/actions/app-publish@v0.24.0 # v0.23.4 # main
+      - uses: lernapps/tooling/actions/app-publish@555dc8e25a59b0ea42741a67952cc6f10bb3f3c1 # v0.24.1 # main
   preview:
     # a pull request from this repo only; on closing, it removes the preview without a check
     if: >-
@@ -58,4 +58,4 @@ jobs:
       pull-requests: write
       pages: read # the app's address, for the comment
     steps:
-      - uses: lernapps/tooling/actions/app-preview@v0.24.0 # v0.23.4 # main
+      - uses: lernapps/tooling/actions/app-preview@555dc8e25a59b0ea42741a67952cc6f10bb3f3c1 # v0.24.1 # main
